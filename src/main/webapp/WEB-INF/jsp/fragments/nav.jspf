@@ -1,0 +1,7 @@
+<div class="topbar">
+  <a class="tab ${activePage == 'books' ? 'active' : ''}" href="/books">Books</a>
+  <a class="tab ${activePage == 'authors' ? 'active' : ''}" href="/authors">Authors</a>
+  <c:if test="${not empty actionLabel}">
+    <button type="button" class="tab-action" data-open-modal="${actionModal}">${actionLabel}</button>
+  </c:if>
+</div>
